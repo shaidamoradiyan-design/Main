@@ -1,0 +1,25 @@
+{
+  "name": "main",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shaidamoradiyan-design/Main.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/shaidamoradiyan-design/Main/issues"
+  },
+  "homepage": "https://github.com/shaidamoradiyan-design/Main#readme",
+  "dependencies": {
+    "@higgsfield/cli": "^1.2.2",
+    "@higgsfield/client": "^0.2.6",
+    "hyperframes": "^0.9.72"
+  }
+}
